@@ -1,2 +1,2 @@
 # Preguntas para entrevista de frontend
-## Performance
+## Tips para postulantes
