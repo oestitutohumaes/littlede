@@ -1,4 +1,4 @@
-# Preguntas para entrevista de frontend
+# vrchat
 
 [![All Contributors](https://img.shields.io/badge/all_contributors-6-orange.svg?style=flat-square)](#contributors)
 
@@ -9,7 +9,7 @@
 
   > _Mientras más seamos, mejores preguntas y mejores respuestas._
 
-- Si tienes alguna idea o sugerencia, [crea un issue](https://github.com/fforres/preguntas-y-respuestas-entrevistas-frontend/issues/new) con el tag `IDEA`, `PREGUNTA`, o `SUGERENCIA`
+- Si tienes alguna idea o sugerencia, [crea un issue](https://github.com/fforres/vrchat/issues/new) con el tag `IDEA`, `PREGUNTA`, o `SUGERENCIA`
 
 - Sube un **Pull Request** para sugerir una pregunta nueva, agregar una respuesta, o complementar/corregir una existente.
 
@@ -63,7 +63,7 @@ Empresa                       | Preguntas | Respuestas
 Agradecimientos y kudos a estas geniales personas! ([Simbología de Emojis](https://github.com/kentcdodds/all-contributors#emoji-key)):
 
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
-| [<img src="https://avatars.githubusercontent.com/u/952992?v=3" width="60px;"/><br /><sub>Felipe Torres (fforres)</sub>](http://www.fforr.es)<br />[💻](https://github.com/fforres/preguntas-y-respuestas-entrevistas-frontend/commits?author=fforres) 💁 👀 [📖](https://github.com/fforres/preguntas-y-respuestas-entrevistas-frontend/commits?author=fforres) | [<img src="https://avatars.githubusercontent.com/u/5105812?v=3" width="60px;"/><br /><sub>Yerko Palma</sub>](yerkopalma.me)<br />[💻](https://github.com/fforres/preguntas-y-respuestas-entrevistas-frontend/commits?author=YerkoPalma) 💁 | [<img src="https://avatars.githubusercontent.com/u/6550470?v=3" width="60px;"/><br /><sub>Jose Nuñez Ahumada</sub>](https://twitter.com/jsDotx3)<br />[💻](https://github.com/fforres/preguntas-y-respuestas-entrevistas-frontend/commits?author=jsDotx3) 💁 | [<img src="https://avatars.githubusercontent.com/u/15242024?v=3" width="60px;"/><br /><sub>Alan Toro</sub>](https://github.com/alantoro)<br />[📖](https://github.com/fforres/preguntas-y-respuestas-entrevistas-frontend/commits?author=alantoro) | [<img src="https://avatars.githubusercontent.com/u/3346428?v=3" width="60px;"/><br /><sub>Hugo Soto</sub>](https://github.com/hsorellana)<br />[📖](https://github.com/fforres/preguntas-y-respuestas-entrevistas-frontend/commits?author=hsorellana) | [<img src="https://avatars.githubusercontent.com/u/7150994?v=3" width="60px;"/><br /><sub>Alexander Espinoza</sub>](https://twitter.com/alexander_eb)<br />[💻](https://github.com/fforres/preguntas-y-respuestas-entrevistas-frontend/commits?author=alexandereb) 💁 |
+| [<img src="https://avatars.githubusercontent.com/u/952992?v=3" width="60px;"/><br /><sub>Felipe Torres (fforres)</sub>](http://www.fforr.es)<br />[💻](https://github.com/fforres/vrchat/commits?author=fforres) 💁 👀 [📖](https://github.com/fforres/vrchat/commits?author=fforres) | [<img src="https://avatars.githubusercontent.com/u/5105812?v=3" width="60px;"/><br /><sub>Yerko Palma</sub>](yerkopalma.me)<br />[💻](https://github.com/fforres/vrchat/commits?author=YerkoPalma) 💁 | [<img src="https://avatars.githubusercontent.com/u/6550470?v=3" width="60px;"/><br /><sub>Jose Nuñez Ahumada</sub>](https://twitter.com/jsDotx3)<br />[💻](https://github.com/fforres/vrchat/commits?author=jsDotx3) 💁 | [<img src="https://avatars.githubusercontent.com/u/15242024?v=3" width="60px;"/><br /><sub>Alan Toro</sub>](https://github.com/alantoro)<br />[📖](https://github.com/fforres/vrchat/commits?author=alantoro) | [<img src="https://avatars.githubusercontent.com/u/3346428?v=3" width="60px;"/><br /><sub>Hugo Soto</sub>](https://github.com/hsorellana)<br />[📖](https://github.com/fforres/vrchat/commits?author=hsorellana) | [<img src="https://avatars.githubusercontent.com/u/7150994?v=3" width="60px;"/><br /><sub>Alexander Espinoza</sub>](https://twitter.com/alexander_eb)<br />[💻](https://github.com/fforres/vrchat/commits?author=alexandereb) 💁 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 <!-- ALL-CONTRIBUTORS-LIST:END -->
 
